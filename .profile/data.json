@@ -1,37 +1,37 @@
 {
- "key": "3b2006be",
- "stars": 22,
+ "key": "2d345d14",
+ "stars": 21,
  "contributions": 511,
- "repos": 52,
+ "repos": 51,
  "followers": 6,
  "languages": [
   [
-   "C",
-   239820272
-  ],
-  [
-   "Roff",
-   19306429
-  ],
-  [
-   "Assembly",
-   8117628
-  ],
-  [
    "C++",
-   1475940
+   824767
   ],
   [
-   "Perl",
-   1189910
+   "C",
+   508375
   ],
   [
-   "Yacc",
-   435309
+   "Python",
+   204242
   ],
   [
-   "Raku",
-   240784
+   "JavaScript",
+   102464
+  ],
+  [
+   "Rust",
+   92017
+  ],
+  [
+   "CMake",
+   28514
+  ],
+  [
+   "CSS",
+   12196
   ]
  ],
  "days": [
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 5,
     "day": 29,
     "today": true
    },
@@ -215,15 +215,6 @@
    "fork": false,
    "stars": 1,
    "language": "C++",
-   "topics": []
-  },
-  {
-   "name": "netbsd-experiments",
-   "url": "https://github.com/Float314/netbsd-experiments",
-   "text": "Ill edit this desc later",
-   "fork": false,
-   "stars": 1,
-   "language": "C",
    "topics": []
   },
   {
