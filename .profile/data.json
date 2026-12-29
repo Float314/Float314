@@ -1,0 +1,666 @@
+{
+ "key": "12e972a1",
+ "stars": 22,
+ "contributions": 510,
+ "repos": 52,
+ "followers": 6,
+ "languages": [
+  [
+   "C",
+   239820272
+  ],
+  [
+   "Roff",
+   19306429
+  ],
+  [
+   "Assembly",
+   8117628
+  ],
+  [
+   "C++",
+   1475940
+  ],
+  [
+   "Perl",
+   1189910
+  ],
+  [
+   "Yacc",
+   435309
+  ],
+  [
+   "Raku",
+   240784
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 3,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 28,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 29,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 3,
+  "longest": 6
+ },
+ "pins": [
+  {
+   "name": "tpedia",
+   "url": "https://github.com/Float314/tpedia",
+   "text": "Wikipedia in your terminal!",
+   "fork": false,
+   "stars": 11,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "localgit",
+   "url": "https://github.com/Float314/localgit",
+   "text": "Turn Your Portable device into a Github-like git repo hosting platform!",
+   "fork": false,
+   "stars": 4,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "c-export-symbols",
+   "url": "https://github.com/Float314/c-export-symbols",
+   "text": "A CLI Tool to export Functions into headers.",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "CatSQL",
+   "url": "https://github.com/Float314/CatSQL",
+   "text": "A Low-Cost SQL Terminal program. Far Better than MySQL!",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": [
+    "lightweight",
+    "lightweight-sql-ide",
+    "sql",
+    "sqlite",
+    "sqlite-database",
+    "sqlparser"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "tpedia",
+   "url": "https://github.com/Float314/tpedia",
+   "text": "Wikipedia in your terminal!",
+   "fork": false,
+   "stars": 11,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "localgit",
+   "url": "https://github.com/Float314/localgit",
+   "text": "Turn Your Portable device into a Github-like git repo hosting platform!",
+   "fork": false,
+   "stars": 4,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "miniterm",
+   "url": "https://github.com/Float314/miniterm",
+   "text": "Minimal Terminal made in C++",
+   "fork": false,
+   "stars": 2,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "fac",
+   "url": "https://github.com/Float314/fac",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "netbsd-experiments",
+   "url": "https://github.com/Float314/netbsd-experiments",
+   "text": "Ill edit this desc later",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "john-xv6",
+   "url": "https://github.com/Float314/john-xv6",
+   "text": "John's way of making an OS. Uses xv6 kernel from MIT",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "zEncrypt",
+   "url": "https://github.com/Float314/zEncrypt",
+   "text": "An archive file type but your files are encrypted!",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "semver-vcmgr",
+   "url": "https://github.com/Float314/semver-vcmgr",
+   "text": "Lightweight single-header semantic version parsing and compatibility utility for modern C++.",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": [
+    "cpp",
+    "cpp23",
+    "library",
+    "semantic-version-control",
+    "version-control"
+   ]
+  },
+  {
+   "name": "scoreutils",
+   "url": "https://github.com/Float314/scoreutils",
+   "text": "extra utilities for people",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "fac-player",
+   "url": "https://github.com/Float314/fac-player",
+   "text": "Tauri UI Implementation of fac (Float314/fac) music format!",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "biblicli",
+   "url": "https://github.com/Float314/biblicli",
+   "text": "Access Bible in the terminal Itself!",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "biblicli-data",
+   "url": "https://github.com/Float314/biblicli-data",
+   "text": "Data for my New CLI Application (biblicli)",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "nvim-conf",
+   "url": "https://github.com/Float314/nvim-conf",
+   "text": "New Neovim Configuration tailored to me. Includes C, C++, Rust and even CMake and Bash lang servers also!",
+   "fork": false,
+   "stars": 0,
+   "language": "Lua",
+   "topics": []
+  },
+  {
+   "name": "dotfiles",
+   "url": "https://github.com/Float314/dotfiles",
+   "text": "Lily's Hyprland Configurations for debian-based apt installations",
+   "fork": true,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "CatSQL",
+   "url": "https://github.com/Float314/CatSQL",
+   "text": "A Low-Cost SQL Terminal program. Far Better than MySQL!",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": [
+    "lightweight",
+    "lightweight-sql-ide",
+    "sql",
+    "sqlite",
+    "sqlite-database",
+    "sqlparser"
+   ]
+  },
+  {
+   "name": "minitools",
+   "url": "https://github.com/Float314/minitools",
+   "text": "Float's amazing collection of mini tools made entirely by ME!",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "song-metadata",
+   "url": "https://github.com/Float314/song-metadata",
+   "text": "A short Rust CLI I Made for editing Song metadata.",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "pyqs",
+   "url": "https://github.com/Float314/pyqs",
+   "text": "pyqs is a statistics project to analyze Previous Year Questions in XML Format and generate Statistics. Ideal tool for students 🚀📝",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "git-lessons",
+   "url": "https://github.com/Float314/git-lessons",
+   "text": "shit repository i made to learn git internals while gitlab finishes its shitass job of uploading without any errors",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "gamabhana",
+   "url": "https://github.com/Float314/gamabhana",
+   "text": "More than 50 fonts with marathi keyboards for GNU/Linux based linux distros",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "gitm",
+   "url": "https://github.com/Float314/gitm",
+   "text": "The new way to mail git patches!",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "alfares",
+   "url": "https://github.com/Float314/alfares",
+   "text": "A short result library",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "cmake-template",
+   "url": "https://github.com/Float314/cmake-template",
+   "text": "Template for CMAKE",
+   "fork": false,
+   "stars": 0,
+   "language": "CMake",
+   "topics": []
+  },
+  {
+   "name": "alfaresult",
+   "url": "https://github.com/Float314/alfaresult",
+   "text": "A result library (class) to C++.",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "cppdiscord-bot",
+   "url": "https://github.com/Float314/cppdiscord-bot",
+   "text": "The C++ Discord community bot",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "float314.github.io",
+   "url": "https://github.com/Float314/float314.github.io",
+   "text": "My personal website :)",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "tpedia.installer",
+   "url": "https://github.com/Float314/tpedia.installer",
+   "text": "Installer for Tpedia. Contains code for package managers",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "nvim-c-cxx-configuration",
+   "url": "https://github.com/Float314/nvim-c-cxx-configuration",
+   "text": "Neovim C/C++ Configurations with NVChad",
+   "fork": false,
+   "stars": 0,
+   "language": "Lua",
+   "topics": []
+  },
+  {
+   "name": "geode-info-bot",
+   "url": "https://github.com/Float314/geode-info-bot",
+   "text": "Geode Info bot - persolnal fork",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "c-export-symbols",
+   "url": "https://github.com/Float314/c-export-symbols",
+   "text": "A CLI Tool to export Functions into headers.",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "free-claude-code",
+   "url": "https://github.com/Float314/free-claude-code",
+   "text": "holy moly try now!",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "geode-deps",
+   "url": "https://github.com/Float314/geode-deps",
+   "text": "Geode Dependencies manager (APIs and all) for Geode-SDK Mods.",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "licensr",
+   "url": "https://github.com/Float314/licensr",
+   "text": "Open-source Software Licensing made it easy!",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "cr-cmake",
+   "url": "https://github.com/Float314/cr-cmake",
+   "text": "A Ligntweight no-git pure cxx filesys project creator",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "gnu-lgpl-v3-sh",
+   "url": "https://github.com/Float314/gnu-lgpl-v3-sh",
+   "text": "Short Header for GNU LGPL v3.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "ccache",
+   "url": "https://github.com/Float314/ccache",
+   "text": "Mini CMakeCache.txt Parser",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "kSTL",
+   "url": "https://github.com/Float314/kSTL",
+   "text": "A freestanding and minimal implementation of the C++ STL",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "execbrander",
+   "url": "https://github.com/Float314/execbrander",
+   "text": "Niche idea for a while. Allows you to specify Metadata files and embed them.",
+   "fork": false,
+   "stars": 0,
+   "language": "CMake",
+   "topics": []
+  },
+  {
+   "name": "justgit",
+   "url": "https://github.com/Float314/justgit",
+   "text": "simple git wrapper that is based on `std::system()`",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "cproj-create-rs",
+   "url": "https://github.com/Float314/cproj-create-rs",
+   "text": "Rust port of cproj-create cause of Visual Runtime Errors",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "cproj-create",
+   "url": "https://github.com/Float314/cproj-create",
+   "text": "cproj-create is a module of an upcoming tool. Allows you to create projects.",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Float314",
+   "url": "https://github.com/Float314/Float314",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "cl-mode",
+   "url": "https://github.com/Float314/cl-mode",
+   "text": "Ever gone through that long process of opening up Developer Cmd Prompts for Visual studio just to access the MSVC compiler? Yeah, me too :(",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "EchoChoke",
+   "url": "https://github.com/Float314/EchoChoke",
+   "text": "Echockoke By axiom",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "crod-dll",
+   "url": "https://github.com/Float314/crod-dll",
+   "text": "no description provided :)",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "semver-vcmgr-dll",
+   "url": "https://github.com/Float314/semver-vcmgr-dll",
+   "text": "A DLL Port of semver-vcmgr.",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "bookmarkLevels",
+   "url": "https://github.com/Float314/bookmarkLevels",
+   "text": "Allows you to bookmark levels into Geometry Dash!",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Level-Notes",
+   "url": "https://github.com/Float314/Level-Notes",
+   "text": "Add notes to levels!",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "useless-program",
+   "url": "https://github.com/Float314/useless-program",
+   "text": "A severly useless program",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "GlobalText-API",
+   "url": "https://github.com/Float314/GlobalText-API",
+   "text": "Renders Characters using CCSprite for International Developers. Mod support for Geometry Dash",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "customize-keybinds-button",
+   "url": "https://github.com/Float314/customize-keybinds-button",
+   "text": "Allows you to customize keybinds mid-play, and (hopefully) Not go to the entire process of going to the geode page :).",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "obamus-prism",
+   "url": "https://github.com/Float314/obamus-prism",
+   "text": "obama!!!!!!!",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  }
+ ]
+}
