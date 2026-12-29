@@ -8,7 +8,6 @@
   "iconFill": true,
   "order": [
     "hero",
-    "socials",
     "about",
     "stack",
     "projects",
@@ -18,7 +17,7 @@
     "buttons"
   ],
   "hidden": [
-    "streak"
+    "streak", "socials"
   ],
   "hero": {
     "greeting": "Hi, I'm",
@@ -146,7 +145,7 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://example.com",
+        "url": "https://float314.github.io",
         "style": "filled"
       },
       {
